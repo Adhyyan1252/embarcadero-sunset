@@ -1,0 +1,25 @@
+# Build artifacts
+walk
+*.ptx
+build/*.o
+build/*.d
+build/clearance10
+build/motion
+build/modal-env/
+build/route*/
+
+# External libraries fetched during setup
+lib/
+
+# Generated frames, audio, and CSVs
+frames/
+pairs/
+sound/*.csv
+sound/tracks/
+sound/master.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
